@@ -94,14 +94,14 @@ I’ve also built impactful projects like a healthcare platform aimed at simplif
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://github.com/Adnansheikh08">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Adnansheikh08&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Adnansheikh08&theme=tokyonight" alt="mohdAdnan" />
+  <a href="https://github.com/adnan-tranzita">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=adnan-tranzita&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=adnan-tranzita&theme=tokyonight" alt="mohdAdnan" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adnansheikh08&theme=tokyonight&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnan-tranzita&theme=tokyonight&layout=compact" alt="Top Languages" />
 </p>
 ## 😄 Random Dev Joke
 
