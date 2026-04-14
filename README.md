@@ -2,7 +2,7 @@
 <img align="right" alt="Coding" width="400" src="https://github.com/ayushparikh-code/ayushparikh-code/blob/main/coding-freak%20(1).gif">
 
 👨‍💻 About Me
-<br/> 🚀 Name's Adnan, a **Software Development Engineer (SDE)** at **:contentReference[oaicite:1]{index=1}**, with a strong foundation in frontend development and growing expertise in backend systems.
+<br/> 🚀 Name's Adnan, a **Software Development Engineer (SDE)** at **Tranzita**, with a strong foundation in frontend development and growing expertise in backend systems.
 
 I specialize in building scalable, user-centric web applications, and have hands-on experience working on real-world production systems. At Tranzita, I contribute to developing dynamic UI architectures, implementing robust backend workflows, and optimizing performance for complex applications.
 
