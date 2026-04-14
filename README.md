@@ -37,6 +37,10 @@ I’ve also built impactful projects like a healthcare platform aimed at simplif
       <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65" />
       <br>C++
     </td>
+    <td align="center" width="96">
+      <img src="https://techstack-generator.vercel.app/next-icon.svg" alt="Nextjs" width="65" height="65" />
+      <br>NextJS
+    </td>
   </tr>
   <tr>
     <td align="center" width="96">
